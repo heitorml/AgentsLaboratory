@@ -24,7 +24,7 @@ Laboratório de estudos do **Microsoft Agent Framework** em .NET: um menu de con
 ## Estrutura
 
 ```
-FirstAgent/
+AgentsLaboratory/
 ├── Program.cs                  # Menu de amostras + configuração (user secrets)
 ├── Agents/
 │   ├── PlanningCopilot/        # Agente básico + DevUI
@@ -71,7 +71,7 @@ $env:GITHUB_PERSONAL_ACCESS_TOKEN = "seu-token"   # só para a opção 4
 ## Como rodar
 
 ```powershell
-dotnet run --project AgentLab.csproj
+dotnet run --project AgentsLaboratory.csproj
 ```
 
 Escolha a amostra pelo número no menu; `q` sai. Comece pela opção 5 (mocks, sem custo) para ver o desenho do workflow, depois suba para as amostras com modelo real.
