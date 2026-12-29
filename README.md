@@ -1,4 +1,4 @@
-# FirstAgent (AgentLab)
+# AgentsLaboratory (AgentLab)
 
 Laboratório de estudos do **Microsoft Agent Framework** em .NET: um menu de console com amostras progressivas de agentes e workflows, do agente básico com DevUI até orquestração multiagente no Azure AI Foundry. Projeto pessoal de aprendizado — os conceitos daqui alimentam a Eva e a arquitetura de agentes do SalesRepresentative.
 
