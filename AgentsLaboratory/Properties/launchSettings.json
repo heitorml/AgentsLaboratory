@@ -1,0 +1,19 @@
+{
+  "profiles": {
+    "Agentslaboratory": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "AIConfig:Endpoint": "https://agent-lab.services.ai.azure.com/openai/v1/responses",
+        "FOUNDRY_PROJECT_ENDPOINT": "https://agent-labs.services.ai.azure.com/api/projects/AI-Agent-Secret-proj",
+        "FOUNDRY_MODEL": "gpt-4.1-mini"
+      },
+      "applicationUrl": "https://localhost:56715;http://localhost:56716"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
+
