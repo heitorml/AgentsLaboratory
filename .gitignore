@@ -1,0 +1,23 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/AgentsLaboratory/FileContentIndex
+*.wsuo
+/.vs/AgentsLaboratory/v18
+*.sqlite
+/.vs/VSWorkspaceState.json
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/config
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/DesignTimeBuild
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/FileContentIndex
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/v18/.futdcache.v2
+*.suo
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/v18/DocumentLayout.backup.json
+/backend/src/AgentsLaboratory/.vs/AgentsLaboratory.slnx/v18
+/backend/src/AgentsLaboratory/.vs/ProjectEvaluation
+/backend/src/AgentsLaboratory/AgentsLaboratory/bin/Debug/net11.0
+/backend/src/AgentsLaboratory/AgentsLaboratory/obj
+*.user
+/.vs
+/AgentsLaboratory/bin/Debug/net11.0
+/AgentsLaboratory/obj
